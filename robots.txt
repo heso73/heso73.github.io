@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heso73.github.io/pa-a-pa/sitemap.xml
